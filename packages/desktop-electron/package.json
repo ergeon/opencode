@@ -43,7 +43,7 @@
     "@types/bun": "catalog:",
     "@types/node": "catalog:",
     "@typescript/native": "catalog:",
-    "electron": "40.4.1",
+    "electron": "42.11.16",
     "electron-builder": "^26",
     "electron-vite": "^5",
     "typescript": "catalog:",
