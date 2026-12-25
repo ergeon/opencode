@@ -5,7 +5,7 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "typecheck": "tsgo -b",
+    "typecheck": "tsc -b",
     "predev": "bun ./scripts/predev.ts",
     "dev": "vite",
     "build": "bun run typecheck && vite build",
@@ -37,8 +37,8 @@
     "@actions/artifact": "4.0.0",
     "@tauri-apps/cli": "^2",
     "@types/bun": "catalog:",
-    "@typescript/native-preview": "catalog:",
-    "typescript": "~5.6.2",
+    "@typescript/native": "catalog:",
+    "typescript": "catalog:",
     "vite": "catalog:"
   }
 }
